@@ -55,5 +55,3 @@ I started with **DSMP (Data Science Mentorship Program)** and built my foundatio
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=SamirLakhe&theme=radical" alt="GitHub streak" />
 </p>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=SamirLakhe&theme=react-dark" alt="Contribution graph" />
