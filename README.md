@@ -45,5 +45,15 @@ I started with **DSMP (Data Science Mentorship Program)** and built my foundatio
 - LinkedIn: [Samir Lakhe](https://www.linkedin.com/in/lakhe-samir-93433239b/)
 - Email: [samirlakhe123@gmail.com](mailto:samirlakhe123@gmail.com)
 
-### ⚡ Fun fact
-I like football ⚽ and esports, which is probably why I ended up scraping match stats.
+### 📊 GitHub Stats
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=SamirLakhe&show_icons=true&theme=radical" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SamirLakhe&layout=compact&theme=radical" alt="Top languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=SamirLakhe&theme=radical" alt="GitHub streak" />
+</p>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=SamirLakhe&theme=react-dark" alt="Contribution graph" />
