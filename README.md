@@ -11,16 +11,14 @@ I started with **DSMP (Data Science Mentorship Program)** and built my foundatio
   - ⚽ FotMob player match-stats scraper (BeautifulSoup + pandas)
 - Loading cleaned datasets into **MySQL** and querying them with SQL
 - Building dashboards in **Tableau**
-
+  
 ### 🌱 Currently learning
-- Python for data science: NumPy, pandas, matplotlib
-- SQL and data visualization
-- Machine learning fundamentals, the next step on my AI/ML path
+- Machine learning fundamentals
 
 ### 🎓 Background
 - 3rd-year Computer Engineering student
 - Coursework: Data Structures & Algorithms, Operating Systems, Digital Electronics, Electromagnetics, and more
-- Learned **C and C++** in college, and picked up **Python** on my own
+- Learned **C, C++, Python** in college
 
 ### 🛠️ Tech stack
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
