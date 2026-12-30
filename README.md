@@ -1,6 +1,6 @@
 ## Hi there 👋 I'm Samir Lakhe
 
-Computer engineering student from Nepal 🇳🇵, building a career in **AI & Machine Learning**.
+Computer engineering student from Nepal 🇳🇵, building a career in **Data Science**.
 
 ### 🚀 My journey
 I started with **DSMP (Data Science Mentorship Program)** and built my foundation in Python, data analysis, and SQL. Now I'm using that base to move into machine learning and AI.
